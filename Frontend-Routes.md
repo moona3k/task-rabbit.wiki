@@ -1,3 +1,4 @@
+## Frontend Routes
 Our components are organized as follows:
 + `Root`
   + `App`
@@ -10,6 +11,12 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/`
   + `Splash`
 + `/login`
-  + `SessionForm`
+  + `SessionForm` 
 + `/signup`
   + `SessionForm`
++ `/task_description`
+  + `TaskForm`
++ `/select_tasker`
+  + `Select tasker`
++ `/confirm`
+  + `Finalize and confirm tasker`
