@@ -1,5 +1,7 @@
 Welcome to the Task Rabbit wiki!
 
+[Live Demo](https://moon-task-rabbit-clone.herokuapp.com/)
+
 # Task Rabbit Design Documents
 
 [Schema](https://github.com/moona3k/task-rabbit/wiki/Database-Schema)
