@@ -14,9 +14,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `SessionForm` 
 + `/signup`
   + `SessionForm`
-+ `/task_description`
++ `/task-description`
   + `TaskForm`
-+ `/select_tasker`
-  + `Select tasker`
++ `/select-tasker`
+  + `SelectTasker`
 + `/confirm`
-  + `Finalize and confirm tasker`
+  + `ConfirmTasker`
