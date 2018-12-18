@@ -27,18 +27,18 @@
     taskers: {
       1: {
         id: 1,
-        hourly_rate: 25.50,
-        bio_long: "As part of the TaskRabbit community, I pride myself on helping people with various types of work in a way that not only saves money but also time. Money can be replaced but time is unfortunately something we all good use more of.",
-        bio_short: "Keep the TaskPoster updated on the task and to make sure the task is completed. No Excuses!",
+        hourlyRate: 25.50,
+        bioLong: "As part of the TaskRabbit community, I pride myself on helping people with various types of work in a way that not only saves money but also time. Money can be replaced but time is unfortunately something we all good use more of.",
+        bioShort: "Keep the TaskPoster updated on the task and to make sure the task is completed. No Excuses!",
         status: "Elite Tasker",
-        user_id: 2
+        userId: 2
       },
       2: {
         id: 2,
-        hourly_rate: 59.99,
-        bio_long: "I am a very responsible and hard working person who always try to find the best way to solve your problem and fix whatever you need.",
-        bio_short: "To finish your task as fast and efficient as possible and help you to solve your problem whether it is moving, cleaning or fixing things in order for you to meet your needs.",
-        user_id: 3
+        hourlyRate: 59.99,
+        bioLong: "I am a very responsible and hard working person who always try to find the best way to solve your problem and fix whatever you need.",
+        bioShort: "To finish your task as fast and efficient as possible and help you to solve your problem whether it is moving, cleaning or fixing things in order for you to meet your needs.",
+        userId: 3
       },
     },
   tasks: {
@@ -58,8 +58,8 @@
       title: "Best tasker ever",
       body: "He did an superb job at building my ikea furniture",
       rating: 5,
-      author_id: 2,
-      tasker_id: 1
+      authorId: 2,
+      taskerId: 1
     }
   }
   },
